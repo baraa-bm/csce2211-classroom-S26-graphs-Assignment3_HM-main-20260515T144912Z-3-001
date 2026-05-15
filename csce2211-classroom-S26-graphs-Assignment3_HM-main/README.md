@@ -19,3 +19,15 @@ To run the main program:
 ```
 .\build\Code_library_run.exe
 ```
+
+## How to Run the Tests
+
+after building the project, you can use the following command:
+```
+.\build\Google_tests\Google_Tests_run.exe
+```
+
+## Assumptions and Notes
+-The graph is directed and weighted.
+-The graph data is read from Code_library/graph.txt
+-Google Test is used to validate the implementation.
