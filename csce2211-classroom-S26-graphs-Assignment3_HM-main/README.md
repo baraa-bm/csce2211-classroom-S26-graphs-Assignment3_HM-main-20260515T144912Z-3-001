@@ -13,8 +13,9 @@ The algorithms provided here are tested using Google test.
 ```powershell
 cmake -S . -B build
 cmake --build build
-
+```
 To run the main program:
 
 ```
 .\build\Code_library_run.exe
+```
