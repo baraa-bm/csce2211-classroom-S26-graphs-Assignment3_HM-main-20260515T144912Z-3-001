@@ -28,6 +28,6 @@ after building the project, you can use the following command:
 ```
 
 ## Assumptions and Notes
--The graph is directed and weighted.
--The graph data is read from Code_library/graph.txt
--Google Test is used to validate the implementation.
+*The graph is directed and weighted.
+*The graph data is read from Code_library/graph.txt
+*Google Test is used to validate the implementation.
