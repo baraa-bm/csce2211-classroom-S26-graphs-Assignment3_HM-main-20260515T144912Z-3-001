@@ -1,3 +1,19 @@
+/********************************************************************************
+* WARNING: Please do not remove or modify this comment block.
+ *
+ * Student Information:
+ * Name: Baraa Ben Mansour____________________
+ * Student ID: 900244128_______________
+ * Section Number: 1__________________
+ *
+ * Instructions:
+ * - Fill out your name, student ID, and section number above.
+ * - This information is mandatory for the submission of your assignment.
+ * - Do not modify this file beyond the specified tasks and guidelines.
+ *
+ ********************************************************************************/
+
+
 #include "graph.h"
 #include <iostream>
 

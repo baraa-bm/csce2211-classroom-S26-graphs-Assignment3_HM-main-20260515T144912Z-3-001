@@ -1,0 +1,19 @@
+# ninja log v6
+4559	4749	8005621705221279	lib/gtest_maind.lib	5b76ac33c29f57c0
+4220	4467	8005621701856715	lib/gmockd.lib	beba1619a55ed598
+4184	4456	8005621701484485	lib/gmock_maind.lib	5a4938573bcba3c1
+49	1235	8005612358858121	Code_library/CMakeFiles/Code_library.dir/dijkstra_floyd.cpp.obj	4050e7637e10551a
+92	3107	8005621660578420	Google_tests/CMakeFiles/Google_Tests_run.dir/Testcases.cpp.obj	b50d75a67078e7fe
+8	1480	8005612358493159	Code_library/CMakeFiles/Code_library.dir/graph.cpp.obj	2c2eb9456a25b3bd
+95	1877	8005612359357371	CMakeFiles/Code_library_run.dir/main.cpp.obj	e40535513d1f9819
+4327	4559	8005621702908755	lib/gtestd.lib	b0a8ccbf80e191a1
+356	2775	8005612452199891	Code_library_run.exe	ee1b72e902317e69
+46	2547	8005621660123635	Google_tests/lib/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	4cce954ff907e258
+224	4184	8005621661888206	Google_tests/lib/googlemock/CMakeFiles/gmock_main.dir/__/googletest/src/gtest-all.cc.obj	494a8b3b368510da
+314	2829	8005621662786361	Google_tests/lib/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	15211eecb1796321
+4750	7219	8005621707086241	Google_tests/Google_Tests_run.exe	cadab3d7bb5e34b6
+9	355	8005612448759484	Code_library/Code_library.lib	565efd15adbb1d5f
+269	3273	8005621662342776	Google_tests/lib/googlemock/CMakeFiles/gmock_main.dir/src/gmock-all.cc.obj	c81a6e12ab15fe7
+179	3314	8005621661438900	Google_tests/lib/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	8800cf57f7794173
+134	4220	8005621660986592	Google_tests/lib/googlemock/CMakeFiles/gmock.dir/__/googletest/src/gtest-all.cc.obj	91d937dea6a87c54
+8	4327	8005621659729256	Google_tests/lib/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	695a268bd78b2e93
